@@ -1,0 +1,13 @@
+.env
+.idea
+__pycache__
+.DS_Store
+*.pyc
+*__pycache__
+/models
+*.png
+!templates/interfaces/img.png
+/grad_cam
+/graphs
+/analysis
+.venv
